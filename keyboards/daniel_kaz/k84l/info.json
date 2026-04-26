@@ -11,10 +11,7 @@
     "bootloader": "stm32-dfu",
     "features": {
         "bootmagic": true,
-        "mousekey": false,
         "extrakey": true,
-        "console": false,
-        "command": false,
         "nkro": true
     },
     "matrix_pins": {
